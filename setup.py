@@ -184,7 +184,7 @@ install_requires = [
     "sounddevice==0.3.10",
     "PyOpenGL==3.1.0",
     "PyOpenGL-accelerate==3.1.0",
-    "docutils==0.14",
+    "docutils==0.23.1",
     "numpy==1.16.2",
     "PyQt5==5.10.1",
     "appdirs==1.4.3",
